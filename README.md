@@ -1,6 +1,6 @@
-# 🌿 Green Horizon
+# 🌿 Green Labs
 
-**Green Horizon** is a unified platform for sustainable living and smart environmental solutions. It brings together a suite of eco-conscious applications that promote green transportation, smart waste management, cleaner air, and local food systems using modern web technologies, APIs, and machine learning.
+**Green Labs** is a unified platform for sustainable living and smart environmental solutions. It brings together a suite of eco-conscious applications that promote green transportation, smart waste management, cleaner air, and local food systems using modern web technologies, APIs, and machine learning.
 
 ---
 
@@ -48,8 +48,8 @@ Your real-time air quality companion:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/green-horizon.git
-   cd green-horizon
+   git clone https://github.com/doodle-pro/green-Labs.git
+   cd green-Labs
 Insert your API keys in config.js:
 
 javascript
@@ -63,7 +63,7 @@ Run locally by opening index.html in a browser, or deploy via your preferred pla
 pgsql
 Copy
 Edit
-green-horizon/
+green-Labs/
 ├── index.html
 ├── ecoRoute/
 │   ├── map.html
